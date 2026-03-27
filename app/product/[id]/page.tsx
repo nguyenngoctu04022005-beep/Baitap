@@ -20,7 +20,6 @@ export default async function Page({
     <div className="min-h-screen bg-[#d8d8bd] py-12 px-6">
       <div className="max-w-6xl mx-auto bg-white rounded-3xl shadow-sm border border-stone-100 overflow-hidden">
         <div className="flex flex-col md:flex-row">
-          {/* Cột Trái: Hình ảnh sản phẩm */}
           <div className="w-full md:w-1/2 bg-stone-50 p-12 flex items-center justify-center border-b md:border-b-0 md:border-r border-stone-100">
             <div className="relative aspect-square w-full max-w-[400px]">
               <img
@@ -31,21 +30,17 @@ export default async function Page({
             </div>
           </div>
 
-          {/* Cột Phải: Thông tin sản phẩm */}
           <div className="w-full md:w-1/2 p-8 md:p-16 flex flex-col justify-center">
-            {/* Category & Breadcrumb nhỏ */}
             <nav className="text-[10px] uppercase tracking-[0.2em] text-stone-400 font-bold mb-4 flex gap-2">
               <span className="hover:text-stone-900 cursor-pointer">Shop</span>
               <span>/</span>
               <span className="text-stone-900">{product.category}</span>
             </nav>
 
-            {/* Tiêu đề */}
             <h1 className="text-3xl md:text-4xl font-serif text-stone-900 leading-tight mb-6">
               {product.title}
             </h1>
 
-            {/* Giá tiền */}
             <div className="flex items-baseline gap-4 mb-8 pb-8 border-b border-stone-100">
               <span className="text-3xl font-bold text-stone-900">
                 ${product.price}
@@ -55,7 +50,6 @@ export default async function Page({
               </span>
             </div>
 
-            {/* Mô tả */}
             <div className="mb-10">
               <h4 className="text-[11px] uppercase tracking-widest font-bold text-stone-900 mb-3">
                 Description
@@ -65,7 +59,6 @@ export default async function Page({
               </p>
             </div>
 
-            {/* Nút bấm hành động */}
             <div className="flex flex-col sm:flex-row gap-4">
               <button className="flex-1 bg-stone-900 text-white py-4 rounded-xl font-bold text-xs uppercase tracking-widest hover:bg-stone-800 transition-all active:scale-95 shadow-lg shadow-stone-200">
                 Add to Cart
@@ -87,7 +80,6 @@ export default async function Page({
               </button>
             </div>
 
-            {/* Cam kết nhỏ dưới nút */}
             <div className="mt-8 flex items-center gap-6 text-[10px] text-stone-400 uppercase tracking-tighter font-medium">
               <div className="flex items-center gap-2">
                 <div className="w-1.5 h-1.5 bg-green-500 rounded-full"></div> In
